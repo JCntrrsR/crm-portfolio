@@ -36,6 +36,6 @@ TypeScript · React · Tailwind · shadcn/ui
 
 This repository is the **public portfolio representation** of the project described at:
 
-https://jootacee.pages.dev/en/projects/crm/
+https://laboratoria-dev.pages.dev/en/projects/crm/
 
 It exists to demonstrate technical capability and is **not** the complete production source. The full private repository remains private.
